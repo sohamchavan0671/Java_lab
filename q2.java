@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class qs2 {
+public class q2 {
     static class Node {
         int data;
         Node prev;
